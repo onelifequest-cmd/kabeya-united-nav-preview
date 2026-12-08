@@ -1,0 +1,19 @@
+4a5
+> <meta name="robots" content="noindex,nofollow">
+419a421,430
+> 
+> /* Mortgage in main menu (client request Dec 8) */
+> .nav__links a.nav__mortgage{color:var(--gold-hi)}
+> .nav__links a.nav__mortgage:hover{color:#fff}
+> .nav__quick{display:none}
+> @media (max-width:1023px){
+>   .nav__quick{display:inline-flex;align-items:center;margin-left:auto;margin-right:-8px;height:40px;padding:0 14px;border:1.5px solid var(--gold);border-radius:6px;color:var(--gold-hi);font-family:var(--f-display);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+>   .nav__quick:hover{background:var(--gold);color:var(--ink)}
+> }
+> @media (max-width:359px){.nav__quick{padding:0 10px;font-size:12px;letter-spacing:.1em}}
+458a470
+>     <a class="nav__quick" href="https://kabeyaunited.com/mortgage">Mortgage</a>
+460a473
+>       <li><a class="nav__mortgage" href="https://kabeyaunited.com/mortgage">Mortgage</a></li>
+466d478
+<         <li><a href="https://kabeyaunited.com/mortgage">Mortgage</a></li>
